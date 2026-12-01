@@ -1,4 +1,4 @@
-## Updated on 2026.11.30
+## Updated on 2026.12.01
 
 <details>
   <summary>Table of Contents</summary>
@@ -11,6 +11,15 @@
 
 |Publish Date|Title|Authors|Paper|
 |---|---|---|---|
+|**2026-11-30**|**What must be built in? Small spiking networks learning $4\times4$ Sudoku across levels of skill encapsulation**|Shuyao Gao et al.|[2611.41343v1](http://arxiv.org/abs/2611.41343v1)|
+|**2026-11-30**|**SNN-STEM: Towards High-Performance Aerial Object Detection with Frequency-Enhanced Spiking Neural Networks**|Yuxuan Hou et al.|[2611.41219v1](http://arxiv.org/abs/2611.41219v1)|
+|**2026-11-29**|**SpikeEEGNet: Spike-Driven Masked Autoencoder for Efficient EEG Modeling**|Yongchang Gao et al.|[2611.39745v1](http://arxiv.org/abs/2611.39745v1)|
+|**2026-11-29**|**SpikeBill: An Open Cost Simulator for Large Spiking Neural Networks on Multi-Chip Neuromorphic Systems**|Hyunseok Oh et al.|[2611.39354v1](http://arxiv.org/abs/2611.39354v1)|
+|**2026-11-28**|**Material-Timescale Matching in Memristive Spiking Neural Networks for Continual Myoelectric Decoding**|Ivan Kipelkin et al.|[2611.39011v1](http://arxiv.org/abs/2611.39011v1)|
+|**2026-11-28**|**Temporal Predictive Coding for Training-Free ANN-to-SNN Conversion**|Xiaoli Liu et al.|[2611.39006v1](http://arxiv.org/abs/2611.39006v1)|
+|**2026-11-28**|**SPARC: Task-Free Class-Incremental Learning for Deep Spiking Neural Networks under a Local Rule**|Lorenzo Capuano et al.|[2611.38823v1](http://arxiv.org/abs/2611.38823v1)|
+|**2026-11-27**|**Characterizing Behavioral Policy Differentiation under Aggregation and Credit Assignment in Co-Evolved Spiking Neural Network Ensembles**|Catherine Rodriquez et al.|[2611.37661v1](http://arxiv.org/abs/2611.37661v1)|
+|**2026-11-27**|**Fully three-dimensional Lévy femtoscopic analysis of the pion pair source in UrQMD Au + Au collisions using a fast Fourier transform**|Matyas Molnar et al.|[2611.37384v1](http://arxiv.org/abs/2611.37384v1)|
 |**2026-11-25**|**Trading BRAM for LUTs: Hybrid Bit-Level Weight Storage for FPGA-Based Spiking Neural Networks**|Dimitrios Sekertzis et al.|[2611.32288v2](http://arxiv.org/abs/2611.32288v2)|
 |**2026-11-25**|**Hardware-Aware Model Inversion in Memristive Spiking Neural Networks**|Pablo Sorrentino et al.|[2610.39688v3](http://arxiv.org/abs/2610.39688v3)|
 |**2026-11-25**|**Decoupling the clocks of learning and computing in spiking neural networks**|Michalis Pagkalos et al.|[2611.34381v1](http://arxiv.org/abs/2611.34381v1)|
@@ -3629,5 +3638,5 @@
 |**2019-07-15**|**Concentration of the matrix-valued minimum mean-square error in optimal Bayesian inference**|Jean Barbier et.al.|[1907.07103v1](http://arxiv.org/abs/1907.07103v1)|**[link](http://arxiv.org/abs/1907.07103v1)**|
 |**2019-07-12**|**Benchmarking Physical Performance of Neural Inference Circuits**|Dmitri E. Nikonov et.al.|[1907.05748v1](http://arxiv.org/abs/1907.05748v1)|**[link](http://arxiv.org/abs/1907.05748v1)**|
 
-<p align="right">(<a href="#Updated-on-20261130">back to top</a>)</p>
+<p align="right">(<a href="#Updated-on-20261201">back to top</a>)</p>
 
