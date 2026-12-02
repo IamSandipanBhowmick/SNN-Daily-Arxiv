@@ -1,4 +1,4 @@
-## Updated on 2026.12.01
+## Updated on 2026.12.02
 
 <details>
   <summary>Table of Contents</summary>
@@ -11,6 +11,13 @@
 
 |Publish Date|Title|Authors|Paper|
 |---|---|---|---|
+|**2026-12-01**|**Decoupling the clocks of learning and computing in spiking neural networks**|Michalis Pagkalos et al.|[2611.34381v2](http://arxiv.org/abs/2611.34381v2)|
+|**2026-12-01**|**NeuroInk: Retinomorphic Spiking Sequence Modeling for Handwritten Text Recognition**|Xiubo Liang et al.|[2612.01648v1](http://arxiv.org/abs/2612.01648v1)|
+|**2026-12-01**|**Spike-SFT: Selective Parameter Enhancement and Fusion for Efficient Spiking Neural Networks**|Xiubo Liang et al.|[2612.01617v1](http://arxiv.org/abs/2612.01617v1)|
+|**2026-12-01**|**Liquid Reinforcement Learning-Based Beamtracking in RIS-empowered Wireless Networks**|Vasileios Kouvakis et al.|[2612.01265v1](http://arxiv.org/abs/2612.01265v1)|
+|**2026-12-01**|**LAIF: Autoresearch for the Rest of Us. A Framework for Open Computational Problems, with its Results of October and November 2026**|Sebastian Senge et al.|[2612.01141v1](http://arxiv.org/abs/2612.01141v1)|
+|**2026-12-01**|**SpikeFlowVLA: Vision-Language-Action Modeling with Logic-Gated Spiking Flow Matching**|Guoying Sun et al.|[2612.00997v1](http://arxiv.org/abs/2612.00997v1)|
+|**2026-12-01**|**Spike and Stop Early: Neuromorphic-Friendly End-to-End Driving with Risk-Aware Adaptive Ticks**|Aref Ghoreishee et al.|[2612.00943v1](http://arxiv.org/abs/2612.00943v1)|
 |**2026-11-30**|**What must be built in? Small spiking networks learning $4\times4$ Sudoku across levels of skill encapsulation**|Shuyao Gao et al.|[2611.41343v1](http://arxiv.org/abs/2611.41343v1)|
 |**2026-11-30**|**SNN-STEM: Towards High-Performance Aerial Object Detection with Frequency-Enhanced Spiking Neural Networks**|Yuxuan Hou et al.|[2611.41219v1](http://arxiv.org/abs/2611.41219v1)|
 |**2026-11-29**|**SpikeEEGNet: Spike-Driven Masked Autoencoder for Efficient EEG Modeling**|Yongchang Gao et al.|[2611.39745v1](http://arxiv.org/abs/2611.39745v1)|
@@ -22,7 +29,6 @@
 |**2026-11-27**|**Fully three-dimensional Lévy femtoscopic analysis of the pion pair source in UrQMD Au + Au collisions using a fast Fourier transform**|Matyas Molnar et al.|[2611.37384v1](http://arxiv.org/abs/2611.37384v1)|
 |**2026-11-25**|**Trading BRAM for LUTs: Hybrid Bit-Level Weight Storage for FPGA-Based Spiking Neural Networks**|Dimitrios Sekertzis et al.|[2611.32288v2](http://arxiv.org/abs/2611.32288v2)|
 |**2026-11-25**|**Hardware-Aware Model Inversion in Memristive Spiking Neural Networks**|Pablo Sorrentino et al.|[2610.39688v3](http://arxiv.org/abs/2610.39688v3)|
-|**2026-11-25**|**Decoupling the clocks of learning and computing in spiking neural networks**|Michalis Pagkalos et al.|[2611.34381v1](http://arxiv.org/abs/2611.34381v1)|
 |**2026-11-24**|**Low-Power Spiking Neural Network Acceleration with Differential Time Representation: A Modular Hardware Framework**|Daniel Windhager et al.|[2611.32758v1](http://arxiv.org/abs/2611.32758v1)|
 |**2026-11-24**|**HEAR, SEE, SPIKE ONCE: Highly Efficient NeuroAI Temporal Neural Networks for Low-Precision Multimodal Audio-Visual Classification and Online Learning**|Shanmuga Venkatachalam et al.|[2611.31884v1](http://arxiv.org/abs/2611.31884v1)|
 |**2026-11-23**|**A New Perspective on ANN-to-SNN Conversion: Hardware-Aligned Multi-Threshold Neuron Dynamics for Neuromorphic Inference**|Shaohong Gu et al.|[2611.30277v1](http://arxiv.org/abs/2611.30277v1)|
@@ -3638,5 +3644,5 @@
 |**2019-07-15**|**Concentration of the matrix-valued minimum mean-square error in optimal Bayesian inference**|Jean Barbier et.al.|[1907.07103v1](http://arxiv.org/abs/1907.07103v1)|**[link](http://arxiv.org/abs/1907.07103v1)**|
 |**2019-07-12**|**Benchmarking Physical Performance of Neural Inference Circuits**|Dmitri E. Nikonov et.al.|[1907.05748v1](http://arxiv.org/abs/1907.05748v1)|**[link](http://arxiv.org/abs/1907.05748v1)**|
 
-<p align="right">(<a href="#Updated-on-20261201">back to top</a>)</p>
+<p align="right">(<a href="#Updated-on-20261202">back to top</a>)</p>
 

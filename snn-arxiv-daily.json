@@ -1,5 +1,12 @@
 {
   "Spiking Neural Network": {
+    "2611.34381": "|**2026-12-01**|**Decoupling the clocks of learning and computing in spiking neural networks**|Michalis Pagkalos et al.|[2611.34381v2](http://arxiv.org/abs/2611.34381v2)|\n",
+    "2612.01648": "|**2026-12-01**|**NeuroInk: Retinomorphic Spiking Sequence Modeling for Handwritten Text Recognition**|Xiubo Liang et al.|[2612.01648v1](http://arxiv.org/abs/2612.01648v1)|\n",
+    "2612.01617": "|**2026-12-01**|**Spike-SFT: Selective Parameter Enhancement and Fusion for Efficient Spiking Neural Networks**|Xiubo Liang et al.|[2612.01617v1](http://arxiv.org/abs/2612.01617v1)|\n",
+    "2612.01265": "|**2026-12-01**|**Liquid Reinforcement Learning-Based Beamtracking in RIS-empowered Wireless Networks**|Vasileios Kouvakis et al.|[2612.01265v1](http://arxiv.org/abs/2612.01265v1)|\n",
+    "2612.01141": "|**2026-12-01**|**LAIF: Autoresearch for the Rest of Us. A Framework for Open Computational Problems, with its Results of October and November 2026**|Sebastian Senge et al.|[2612.01141v1](http://arxiv.org/abs/2612.01141v1)|\n",
+    "2612.00997": "|**2026-12-01**|**SpikeFlowVLA: Vision-Language-Action Modeling with Logic-Gated Spiking Flow Matching**|Guoying Sun et al.|[2612.00997v1](http://arxiv.org/abs/2612.00997v1)|\n",
+    "2612.00943": "|**2026-12-01**|**Spike and Stop Early: Neuromorphic-Friendly End-to-End Driving with Risk-Aware Adaptive Ticks**|Aref Ghoreishee et al.|[2612.00943v1](http://arxiv.org/abs/2612.00943v1)|\n",
     "2611.41343": "|**2026-11-30**|**What must be built in? Small spiking networks learning $4\\times4$ Sudoku across levels of skill encapsulation**|Shuyao Gao et al.|[2611.41343v1](http://arxiv.org/abs/2611.41343v1)|\n",
     "2611.41219": "|**2026-11-30**|**SNN-STEM: Towards High-Performance Aerial Object Detection with Frequency-Enhanced Spiking Neural Networks**|Yuxuan Hou et al.|[2611.41219v1](http://arxiv.org/abs/2611.41219v1)|\n",
     "2611.39745": "|**2026-11-29**|**SpikeEEGNet: Spike-Driven Masked Autoencoder for Efficient EEG Modeling**|Yongchang Gao et al.|[2611.39745v1](http://arxiv.org/abs/2611.39745v1)|\n",
@@ -11,7 +18,6 @@
     "2611.37384": "|**2026-11-27**|**Fully three-dimensional Lévy femtoscopic analysis of the pion pair source in UrQMD Au + Au collisions using a fast Fourier transform**|Matyas Molnar et al.|[2611.37384v1](http://arxiv.org/abs/2611.37384v1)|\n",
     "2611.32288": "|**2026-11-25**|**Trading BRAM for LUTs: Hybrid Bit-Level Weight Storage for FPGA-Based Spiking Neural Networks**|Dimitrios Sekertzis et al.|[2611.32288v2](http://arxiv.org/abs/2611.32288v2)|\n",
     "2610.39688": "|**2026-11-25**|**Hardware-Aware Model Inversion in Memristive Spiking Neural Networks**|Pablo Sorrentino et al.|[2610.39688v3](http://arxiv.org/abs/2610.39688v3)|\n",
-    "2611.34381": "|**2026-11-25**|**Decoupling the clocks of learning and computing in spiking neural networks**|Michalis Pagkalos et al.|[2611.34381v1](http://arxiv.org/abs/2611.34381v1)|\n",
     "2611.32758": "|**2026-11-24**|**Low-Power Spiking Neural Network Acceleration with Differential Time Representation: A Modular Hardware Framework**|Daniel Windhager et al.|[2611.32758v1](http://arxiv.org/abs/2611.32758v1)|\n",
     "2611.31884": "|**2026-11-24**|**HEAR, SEE, SPIKE ONCE: Highly Efficient NeuroAI Temporal Neural Networks for Low-Precision Multimodal Audio-Visual Classification and Online Learning**|Shanmuga Venkatachalam et al.|[2611.31884v1](http://arxiv.org/abs/2611.31884v1)|\n",
     "2611.30277": "|**2026-11-23**|**A New Perspective on ANN-to-SNN Conversion: Hardware-Aligned Multi-Threshold Neuron Dynamics for Neuromorphic Inference**|Shaohong Gu et al.|[2611.30277v1](http://arxiv.org/abs/2611.30277v1)|\n",
