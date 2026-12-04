@@ -1,5 +1,10 @@
 {
   "Spiking Neural Network": {
+    "2612.05516": "|**2026-12-03**|**SpikeRSI: Recursive Self-Improvement for Spiking Neural Network Design**|Wangcheng Tao et al.|[2612.05516v1](http://arxiv.org/abs/2612.05516v1)|\n",
+    "2611.01345": "|**2026-12-03**|**Unified Dynamics of Training, Learning, and Inference in Neural Networks**|Mian Wang et al.|[2611.01345v3](http://arxiv.org/abs/2611.01345v3)|\n",
+    "2611.30041": "|**2026-12-02**|**Spiking World-Action Models for Robotic Manipulation**|Mingquan Liu et al.|[2611.30041v2](http://arxiv.org/abs/2611.30041v2)|\n",
+    "2612.04296": "|**2026-12-02**|**NIR2FPGA: Compiling Dataflow Accelerators from the Neuromorphic Intermediate Representation**|Michail Rontionov et al.|[2612.04296v1](http://arxiv.org/abs/2612.04296v1)|\n",
+    "2612.03346": "|**2026-12-02**|**Neuromorphic Integrated Sensing, Communication, and Computation: Sensing-Aware Polarity Coding of Spike-Based Waveforms for Split Inference**|Yaya Etiabi et al.|[2612.03346v1](http://arxiv.org/abs/2612.03346v1)|\n",
     "2611.34381": "|**2026-12-01**|**Decoupling the clocks of learning and computing in spiking neural networks**|Michalis Pagkalos et al.|[2611.34381v2](http://arxiv.org/abs/2611.34381v2)|\n",
     "2612.01648": "|**2026-12-01**|**NeuroInk: Retinomorphic Spiking Sequence Modeling for Handwritten Text Recognition**|Xiubo Liang et al.|[2612.01648v1](http://arxiv.org/abs/2612.01648v1)|\n",
     "2612.01617": "|**2026-12-01**|**Spike-SFT: Selective Parameter Enhancement and Fusion for Efficient Spiking Neural Networks**|Xiubo Liang et al.|[2612.01617v1](http://arxiv.org/abs/2612.01617v1)|\n",
@@ -7,6 +12,7 @@
     "2612.01141": "|**2026-12-01**|**LAIF: Autoresearch for the Rest of Us. A Framework for Open Computational Problems, with its Results of October and November 2026**|Sebastian Senge et al.|[2612.01141v1](http://arxiv.org/abs/2612.01141v1)|\n",
     "2612.00997": "|**2026-12-01**|**SpikeFlowVLA: Vision-Language-Action Modeling with Logic-Gated Spiking Flow Matching**|Guoying Sun et al.|[2612.00997v1](http://arxiv.org/abs/2612.00997v1)|\n",
     "2612.00943": "|**2026-12-01**|**Spike and Stop Early: Neuromorphic-Friendly End-to-End Driving with Risk-Aware Adaptive Ticks**|Aref Ghoreishee et al.|[2612.00943v1](http://arxiv.org/abs/2612.00943v1)|\n",
+    "2612.02535": "|**2026-12-01**|**How to Recall Using Stochastic Quantum Spiking Neural Networks**|Dean Brand et al.|[2612.02535v1](http://arxiv.org/abs/2612.02535v1)|\n",
     "2611.41343": "|**2026-11-30**|**What must be built in? Small spiking networks learning $4\\times4$ Sudoku across levels of skill encapsulation**|Shuyao Gao et al.|[2611.41343v1](http://arxiv.org/abs/2611.41343v1)|\n",
     "2611.41219": "|**2026-11-30**|**SNN-STEM: Towards High-Performance Aerial Object Detection with Frequency-Enhanced Spiking Neural Networks**|Yuxuan Hou et al.|[2611.41219v1](http://arxiv.org/abs/2611.41219v1)|\n",
     "2611.39745": "|**2026-11-29**|**SpikeEEGNet: Spike-Driven Masked Autoencoder for Efficient EEG Modeling**|Yongchang Gao et al.|[2611.39745v1](http://arxiv.org/abs/2611.39745v1)|\n",
@@ -21,7 +27,6 @@
     "2611.32758": "|**2026-11-24**|**Low-Power Spiking Neural Network Acceleration with Differential Time Representation: A Modular Hardware Framework**|Daniel Windhager et al.|[2611.32758v1](http://arxiv.org/abs/2611.32758v1)|\n",
     "2611.31884": "|**2026-11-24**|**HEAR, SEE, SPIKE ONCE: Highly Efficient NeuroAI Temporal Neural Networks for Low-Precision Multimodal Audio-Visual Classification and Online Learning**|Shanmuga Venkatachalam et al.|[2611.31884v1](http://arxiv.org/abs/2611.31884v1)|\n",
     "2611.30277": "|**2026-11-23**|**A New Perspective on ANN-to-SNN Conversion: Hardware-Aligned Multi-Threshold Neuron Dynamics for Neuromorphic Inference**|Shaohong Gu et al.|[2611.30277v1](http://arxiv.org/abs/2611.30277v1)|\n",
-    "2611.30041": "|**2026-11-23**|**Spiking World-Action Models for Robotic Manipulation**|Mingquan Liu et al.|[2611.30041v1](http://arxiv.org/abs/2611.30041v1)|\n",
     "2611.31644": "|**2026-11-23**|**The cyborg fly: reflexes survive engineered actuators, coordination needs stand-ins**|Mauricio Muñoz Arias et al.|[2611.31644v1](http://arxiv.org/abs/2611.31644v1)|\n",
     "2611.27953": "|**2026-11-20**|**Real-time neuromorphic audio and vision perception for autonomous robotic applications: Integration and experimental evaluation on a rover platform**|Guillem Fustier-Castillo et al.|[2611.27953v1](http://arxiv.org/abs/2611.27953v1)|\n",
     "2611.27686": "|**2026-11-20**|**Learning in Symbiosis: Heterogeneous Federated Learning with ANNs and SNNs**|Manh V. Nguyen et al.|[2611.27686v1](http://arxiv.org/abs/2611.27686v1)|\n",
