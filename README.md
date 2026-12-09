@@ -1,4 +1,4 @@
-## Updated on 2026.12.08
+## Updated on 2026.12.09
 
 <details>
   <summary>Table of Contents</summary>
@@ -11,6 +11,10 @@
 
 |Publish Date|Title|Authors|Paper|
 |---|---|---|---|
+|**2026-12-08**|**SpikePID: Real-Time Neuromorphic Cluster Counting in Future Drift Chambers**|Ho Fung Tsoi et al.|[2611.00104v2](http://arxiv.org/abs/2611.00104v2)|
+|**2026-12-08**|**Benchmarking of QUBO Solvers Across Heterogeneous Computing Substrates: Event-based, Classical, and Quantum**|Krishna Kant Singh et al.|[2612.13573v1](http://arxiv.org/abs/2612.13573v1)|
+|**2026-12-08**|**Automatic Training and Optimization of Biorealistic Spiking Neural Networks via Exact, Event-Based Gradients**|Lennart P. L. Landsmeer et al.|[2612.13289v1](http://arxiv.org/abs/2612.13289v1)|
+|**2026-12-08**|**From Offline Pretraining to In-Situ Adaptation: Feedback Control Optimizer for Spiking Neural Networks**|Xingshuo Wen et al.|[2612.13175v1](http://arxiv.org/abs/2612.13175v1)|
 |**2026-12-06**|**SpikeWAM: Spike-Based World Action Model**|Xiaoli Liu et al.|[2612.09558v1](http://arxiv.org/abs/2612.09558v1)|
 |**2026-12-05**|**SMCF: Brain-Inspired Spiking Multi-Compartment Fusion for Multimodal Sentiment Analysis**|JinHe Lai et al.|[2612.08880v1](http://arxiv.org/abs/2612.08880v1)|
 |**2026-12-05**|**LIME: LIF Compression and Micro-architecture Design for Efficient SNN-Chiplet Deployment**|Ram Subramanian Iyer et al.|[2612.08612v1](http://arxiv.org/abs/2612.08612v1)|
@@ -44,6 +48,7 @@
 |**2026-11-27**|**EDICT: Event-Driven RRAM-CIM for Reliable Binarized Temporal Spiking Network Inference**|Fatemeh Shirinzadeh et al.|[2612.08117v1](http://arxiv.org/abs/2612.08117v1)|
 |**2026-11-25**|**Trading BRAM for LUTs: Hybrid Bit-Level Weight Storage for FPGA-Based Spiking Neural Networks**|Dimitrios Sekertzis et al.|[2611.32288v2](http://arxiv.org/abs/2611.32288v2)|
 |**2026-11-25**|**Hardware-Aware Model Inversion in Memristive Spiking Neural Networks**|Pablo Sorrentino et al.|[2610.39688v3](http://arxiv.org/abs/2610.39688v3)|
+|**2026-11-25**|**Hard Resets Compose: Exact Time-Parallel Spiking Neurons via Piecewise-Affine Map Scans**|Dekun Yang et al.|[2612.11799v1](http://arxiv.org/abs/2612.11799v1)|
 |**2026-11-24**|**Low-Power Spiking Neural Network Acceleration with Differential Time Representation: A Modular Hardware Framework**|Daniel Windhager et al.|[2611.32758v1](http://arxiv.org/abs/2611.32758v1)|
 |**2026-11-24**|**HEAR, SEE, SPIKE ONCE: Highly Efficient NeuroAI Temporal Neural Networks for Low-Precision Multimodal Audio-Visual Classification and Online Learning**|Shanmuga Venkatachalam et al.|[2611.31884v1](http://arxiv.org/abs/2611.31884v1)|
 |**2026-11-23**|**A New Perspective on ANN-to-SNN Conversion: Hardware-Aligned Multi-Threshold Neuron Dynamics for Neuromorphic Inference**|Shaohong Gu et al.|[2611.30277v1](http://arxiv.org/abs/2611.30277v1)|
@@ -105,7 +110,6 @@
 |**2026-10-27**|**Hardware-Matched Spiking Neural Networks for Real-Time Purkinje Cell Spike Classification**|Arooba Farhan et al.|[2610.37104v1](http://arxiv.org/abs/2610.37104v1)|
 |**2026-10-26**|**Midrapidity dip and limiting fragmentation of charged hadrons from RHIC to LHC energies**| Neeraj et al.|[2610.35456v1](http://arxiv.org/abs/2610.35456v1)|
 |**2026-10-26**|**Characterizing Privacy Leakage in Spiking Neural Networks: A Systematic Analysis of Temporal Dynamics, Stochasticity, Neuronal Dynamics and Learning Mechanisms**|Ayana Moshruba et al.|[2610.36243v1](http://arxiv.org/abs/2610.36243v1)|
-|**2026-10-26**|**SpikePID: Real-Time Neuromorphic Cluster Counting in Future Drift Chambers**|Ho Fung Tsoi et al.|[2611.00104v1](http://arxiv.org/abs/2611.00104v1)|
 |**2026-10-23**|**PAFS: Perturbation-Aware Firing Scaffolds for Robust Event-Based SNNs**|Ning Liu et al.|[2610.32409v1](http://arxiv.org/abs/2610.32409v1)|
 |**2026-10-23**|**A Resource-Efficient and Precision-Scalable FPGA Accelerator for Spiking Neural Networks Using Minifloat Arithmetic**|Ali Mehrabi et al.|[2610.32052v1](http://arxiv.org/abs/2610.32052v1)|
 |**2026-10-22**|**Bio-Inspired Auditory Processing: Coupling Parallel Resonate-and-Fire Dynamics with Ternary Recurrent Networks for Speech Recognition**|Pavlos Poulos et al.|[2610.29720v2](http://arxiv.org/abs/2610.29720v2)|
@@ -3659,5 +3663,5 @@
 |**2019-07-15**|**Concentration of the matrix-valued minimum mean-square error in optimal Bayesian inference**|Jean Barbier et.al.|[1907.07103v1](http://arxiv.org/abs/1907.07103v1)|**[link](http://arxiv.org/abs/1907.07103v1)**|
 |**2019-07-12**|**Benchmarking Physical Performance of Neural Inference Circuits**|Dmitri E. Nikonov et.al.|[1907.05748v1](http://arxiv.org/abs/1907.05748v1)|**[link](http://arxiv.org/abs/1907.05748v1)**|
 
-<p align="right">(<a href="#Updated-on-20261208">back to top</a>)</p>
+<p align="right">(<a href="#Updated-on-20261209">back to top</a>)</p>
 
