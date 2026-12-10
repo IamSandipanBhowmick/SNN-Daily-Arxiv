@@ -1,4 +1,4 @@
-## Updated on 2026.12.09
+## Updated on 2026.12.10
 
 <details>
   <summary>Table of Contents</summary>
@@ -11,6 +11,14 @@
 
 |Publish Date|Title|Authors|Paper|
 |---|---|---|---|
+|**2026-12-09**|**Spiking World Models with Persistent Dendritic Neurons**|Mingquan Liu et al.|[2612.08109v2](http://arxiv.org/abs/2612.08109v2)|
+|**2026-12-09**|**Neuromorphic Optical Cochlea with Photonic-Electronic Spiking Neurons for High-Speed Signal Frequency Analysis**|Dafydd Owen-Newns et al.|[2612.15185v1](http://arxiv.org/abs/2612.15185v1)|
+|**2026-12-09**|**SHARP: Sparse Hardware for Accurate Recurrent Processing**|Riccardo Revalor et al.|[2612.15178v1](http://arxiv.org/abs/2612.15178v1)|
+|**2026-12-09**|**RFspkSSM: Spiking State Space Models for Efficient Radar Target Recognition**|Praval Gupta et al.|[2612.15153v1](http://arxiv.org/abs/2612.15153v1)|
+|**2026-12-09**|**A Composable Framework Enabling Substrate-Aware Training for Mixed-Signal Neuromorphic Hardware**|Tim Auberer et al.|[2612.14934v1](http://arxiv.org/abs/2612.14934v1)|
+|**2026-12-09**|**Federated Learning with Locally Learned Spiking Neural Networks**|Mohammadnavid Ghader et al.|[2612.14881v1](http://arxiv.org/abs/2612.14881v1)|
+|**2026-12-09**|**Unleashing SNNs for Object Detection with Time-Modulated Neuron and Dual-Stream Spiking Attention**|Jianshu Zhang et al.|[2612.14713v1](http://arxiv.org/abs/2612.14713v1)|
+|**2026-12-09**|**TRIM: Targeted Refinement of In-Service Mappings for Neuromorphic Processors**|Xinyi Wang et al.|[2612.14652v1](http://arxiv.org/abs/2612.14652v1)|
 |**2026-12-08**|**SpikePID: Real-Time Neuromorphic Cluster Counting in Future Drift Chambers**|Ho Fung Tsoi et al.|[2611.00104v2](http://arxiv.org/abs/2611.00104v2)|
 |**2026-12-08**|**Benchmarking of QUBO Solvers Across Heterogeneous Computing Substrates: Event-based, Classical, and Quantum**|Krishna Kant Singh et al.|[2612.13573v1](http://arxiv.org/abs/2612.13573v1)|
 |**2026-12-08**|**Automatic Training and Optimization of Biorealistic Spiking Neural Networks via Exact, Event-Based Gradients**|Lennart P. L. Landsmeer et al.|[2612.13289v1](http://arxiv.org/abs/2612.13289v1)|
@@ -53,7 +61,6 @@
 |**2026-11-24**|**HEAR, SEE, SPIKE ONCE: Highly Efficient NeuroAI Temporal Neural Networks for Low-Precision Multimodal Audio-Visual Classification and Online Learning**|Shanmuga Venkatachalam et al.|[2611.31884v1](http://arxiv.org/abs/2611.31884v1)|
 |**2026-11-23**|**A New Perspective on ANN-to-SNN Conversion: Hardware-Aligned Multi-Threshold Neuron Dynamics for Neuromorphic Inference**|Shaohong Gu et al.|[2611.30277v1](http://arxiv.org/abs/2611.30277v1)|
 |**2026-11-23**|**The cyborg fly: reflexes survive engineered actuators, coordination needs stand-ins**|Mauricio Muñoz Arias et al.|[2611.31644v1](http://arxiv.org/abs/2611.31644v1)|
-|**2026-11-23**|**Spiking World Models with Persistent Dendritic Neurons**|Mingquan Liu et al.|[2612.08109v1](http://arxiv.org/abs/2612.08109v1)|
 |**2026-11-20**|**Real-time neuromorphic audio and vision perception for autonomous robotic applications: Integration and experimental evaluation on a rover platform**|Guillem Fustier-Castillo et al.|[2611.27953v1](http://arxiv.org/abs/2611.27953v1)|
 |**2026-11-20**|**Learning in Symbiosis: Heterogeneous Federated Learning with ANNs and SNNs**|Manh V. Nguyen et al.|[2611.27686v1](http://arxiv.org/abs/2611.27686v1)|
 |**2026-11-20**|**Spiking Neural Networks Incrementally Track Firing-Rate Networks**|Hyunseok Oh et al.|[2611.27322v1](http://arxiv.org/abs/2611.27322v1)|
@@ -3663,5 +3670,5 @@
 |**2019-07-15**|**Concentration of the matrix-valued minimum mean-square error in optimal Bayesian inference**|Jean Barbier et.al.|[1907.07103v1](http://arxiv.org/abs/1907.07103v1)|**[link](http://arxiv.org/abs/1907.07103v1)**|
 |**2019-07-12**|**Benchmarking Physical Performance of Neural Inference Circuits**|Dmitri E. Nikonov et.al.|[1907.05748v1](http://arxiv.org/abs/1907.05748v1)|**[link](http://arxiv.org/abs/1907.05748v1)**|
 
-<p align="right">(<a href="#Updated-on-20261209">back to top</a>)</p>
+<p align="right">(<a href="#Updated-on-20261210">back to top</a>)</p>
 
