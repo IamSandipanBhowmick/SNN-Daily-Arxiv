@@ -1,4 +1,4 @@
-## Updated on 2026.12.22
+## Updated on 2026.12.23
 
 <details>
   <summary>Table of Contents</summary>
@@ -11,6 +11,8 @@
 
 |Publish Date|Title|Authors|Paper|
 |---|---|---|---|
+|**2026-12-21**|**Hierarchically Gated Spiking Neural Networks for Interpretable Arrhythmia Detection**|Rahul Pemmaraju et al.|[2612.17247v2](http://arxiv.org/abs/2612.17247v2)|
+|**2026-12-20**|**When Weak Attention Goes Silent: Repairing Context-Amplified Attention Distortion in Spiking Language Models**|Sihang Guo et al.|[2612.33343v1](http://arxiv.org/abs/2612.33343v1)|
 |**2026-12-18**|**An operator iteration method based on neural networks for solving elliptic problems to machine precision**|Zhaodong Xu et al.|[2612.30840v1](http://arxiv.org/abs/2612.30840v1)|
 |**2026-12-17**|**Spiking World-Action Models for Robotic Manipulation**|Mingquan Liu et al.|[2611.30041v3](http://arxiv.org/abs/2611.30041v3)|
 |**2026-12-17**|**EDICT: Event-Driven RRAM-CIM for Reliable Binarized Temporal Spiking Network Inference**|Fatemeh Shirinzadeh et al.|[2612.08117v2](http://arxiv.org/abs/2612.08117v2)|
@@ -30,7 +32,6 @@
 |**2026-12-11**|**Convergence-Aware Temporal Exit for Efficient Spiking Neural Network Inference**|Yongqi Ding et al.|[2612.18185v1](http://arxiv.org/abs/2612.18185v1)|
 |**2026-12-11**|**Single-Device Physical Reservoir Computing for Physiological Sensing and Neuromorphic Hardware Monitoring**|Nithil Harris Manimaran et al.|[2612.19392v1](http://arxiv.org/abs/2612.19392v1)|
 |**2026-12-11**|**Spike-driven Drifting Model for Image Generation**|Wenjie Wei et al.|[2612.19206v1](http://arxiv.org/abs/2612.19206v1)|
-|**2026-12-10**|**Hierarchically Gated Spiking Neural Networks for Interpretable Arrhythmia Detection**|Rahul Pemmaraju et al.|[2612.17247v1](http://arxiv.org/abs/2612.17247v1)|
 |**2026-12-10**|**No One-Size-Fits-All: Context-Shaped Neuronal Differentiation for Fully Spike-Driven LLM Conversion**|Sihang Guo et al.|[2612.16361v1](http://arxiv.org/abs/2612.16361v1)|
 |**2026-12-09**|**Spiking World Models with Persistent Dendritic Neurons**|Mingquan Liu et al.|[2612.08109v2](http://arxiv.org/abs/2612.08109v2)|
 |**2026-12-09**|**Neuromorphic Optical Cochlea with Photonic-Electronic Spiking Neurons for High-Speed Signal Frequency Analysis**|Dafydd Owen-Newns et al.|[2612.15185v1](http://arxiv.org/abs/2612.15185v1)|
@@ -3687,5 +3688,5 @@
 |**2019-07-15**|**Concentration of the matrix-valued minimum mean-square error in optimal Bayesian inference**|Jean Barbier et.al.|[1907.07103v1](http://arxiv.org/abs/1907.07103v1)|**[link](http://arxiv.org/abs/1907.07103v1)**|
 |**2019-07-12**|**Benchmarking Physical Performance of Neural Inference Circuits**|Dmitri E. Nikonov et.al.|[1907.05748v1](http://arxiv.org/abs/1907.05748v1)|**[link](http://arxiv.org/abs/1907.05748v1)**|
 
-<p align="right">(<a href="#Updated-on-20261222">back to top</a>)</p>
+<p align="right">(<a href="#Updated-on-20261223">back to top</a>)</p>
 
