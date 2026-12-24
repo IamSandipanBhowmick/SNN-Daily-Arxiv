@@ -1,5 +1,8 @@
 {
   "Spiking Neural Network": {
+    "2611.30277": "|**2026-12-22**|**A New Perspective on ANN-to-SNN Conversion: Hardware-Aligned Multi-Threshold Neuron Dynamics for Neuromorphic Inference**|Shaohong Gu et al.|[2611.30277v2](http://arxiv.org/abs/2611.30277v2)|\n",
+    "2612.37888": "|**2026-12-22**|**Temporal moments at the SNN-ANN interface: what rate readout loses in event-based vision**|Alfaj Uddin Ahmed et al.|[2612.37888v1](http://arxiv.org/abs/2612.37888v1)|\n",
+    "2612.36394": "|**2026-12-22**|**Firefly: Multiplier-Free Spiking State-Space Models for Bit-Exact Parallel On-Device Deployment**|Si Yong Lee et al.|[2612.36394v1](http://arxiv.org/abs/2612.36394v1)|\n",
     "2612.17247": "|**2026-12-21**|**Hierarchically Gated Spiking Neural Networks for Interpretable Arrhythmia Detection**|Rahul Pemmaraju et al.|[2612.17247v2](http://arxiv.org/abs/2612.17247v2)|\n",
     "2612.33343": "|**2026-12-20**|**When Weak Attention Goes Silent: Repairing Context-Amplified Attention Distortion in Spiking Language Models**|Sihang Guo et al.|[2612.33343v1](http://arxiv.org/abs/2612.33343v1)|\n",
     "2612.30840": "|**2026-12-18**|**An operator iteration method based on neural networks for solving elliptic problems to machine precision**|Zhaodong Xu et al.|[2612.30840v1](http://arxiv.org/abs/2612.30840v1)|\n",
@@ -66,7 +69,6 @@
     "2612.11799": "|**2026-11-25**|**Hard Resets Compose: Exact Time-Parallel Spiking Neurons via Piecewise-Affine Map Scans**|Dekun Yang et al.|[2612.11799v1](http://arxiv.org/abs/2612.11799v1)|\n",
     "2611.32758": "|**2026-11-24**|**Low-Power Spiking Neural Network Acceleration with Differential Time Representation: A Modular Hardware Framework**|Daniel Windhager et al.|[2611.32758v1](http://arxiv.org/abs/2611.32758v1)|\n",
     "2611.31884": "|**2026-11-24**|**HEAR, SEE, SPIKE ONCE: Highly Efficient NeuroAI Temporal Neural Networks for Low-Precision Multimodal Audio-Visual Classification and Online Learning**|Shanmuga Venkatachalam et al.|[2611.31884v1](http://arxiv.org/abs/2611.31884v1)|\n",
-    "2611.30277": "|**2026-11-23**|**A New Perspective on ANN-to-SNN Conversion: Hardware-Aligned Multi-Threshold Neuron Dynamics for Neuromorphic Inference**|Shaohong Gu et al.|[2611.30277v1](http://arxiv.org/abs/2611.30277v1)|\n",
     "2611.31644": "|**2026-11-23**|**The cyborg fly: reflexes survive engineered actuators, coordination needs stand-ins**|Mauricio Muñoz Arias et al.|[2611.31644v1](http://arxiv.org/abs/2611.31644v1)|\n",
     "2611.27953": "|**2026-11-20**|**Real-time neuromorphic audio and vision perception for autonomous robotic applications: Integration and experimental evaluation on a rover platform**|Guillem Fustier-Castillo et al.|[2611.27953v1](http://arxiv.org/abs/2611.27953v1)|\n",
     "2611.27686": "|**2026-11-20**|**Learning in Symbiosis: Heterogeneous Federated Learning with ANNs and SNNs**|Manh V. Nguyen et al.|[2611.27686v1](http://arxiv.org/abs/2611.27686v1)|\n",
