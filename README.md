@@ -1,4 +1,4 @@
-## Updated on 2026.12.24
+## Updated on 2026.12.25
 
 <details>
   <summary>Table of Contents</summary>
@@ -11,6 +11,8 @@
 
 |Publish Date|Title|Authors|Paper|
 |---|---|---|---|
+|**2026-12-23**|**Spikes as Needed: Energy-Efficient and Noise-Robust Distributed Neuromorphic Encoding**|Yuchen Yuan et al.|[2612.40014v1](http://arxiv.org/abs/2612.40014v1)|
+|**2026-12-23**|**CRAMER: Low-power CNN-based Hardware Design for Real-time EMG-based Hand Gesture Recognition**|Kamal Sai Malla et al.|[2612.39210v1](http://arxiv.org/abs/2612.39210v1)|
 |**2026-12-22**|**A New Perspective on ANN-to-SNN Conversion: Hardware-Aligned Multi-Threshold Neuron Dynamics for Neuromorphic Inference**|Shaohong Gu et al.|[2611.30277v2](http://arxiv.org/abs/2611.30277v2)|
 |**2026-12-22**|**Temporal moments at the SNN-ANN interface: what rate readout loses in event-based vision**|Alfaj Uddin Ahmed et al.|[2612.37888v1](http://arxiv.org/abs/2612.37888v1)|
 |**2026-12-22**|**Firefly: Multiplier-Free Spiking State-Space Models for Bit-Exact Parallel On-Device Deployment**|Si Yong Lee et al.|[2612.36394v1](http://arxiv.org/abs/2612.36394v1)|
@@ -3690,5 +3692,5 @@
 |**2019-07-15**|**Concentration of the matrix-valued minimum mean-square error in optimal Bayesian inference**|Jean Barbier et.al.|[1907.07103v1](http://arxiv.org/abs/1907.07103v1)|**[link](http://arxiv.org/abs/1907.07103v1)**|
 |**2019-07-12**|**Benchmarking Physical Performance of Neural Inference Circuits**|Dmitri E. Nikonov et.al.|[1907.05748v1](http://arxiv.org/abs/1907.05748v1)|**[link](http://arxiv.org/abs/1907.05748v1)**|
 
-<p align="right">(<a href="#Updated-on-20261224">back to top</a>)</p>
+<p align="right">(<a href="#Updated-on-20261225">back to top</a>)</p>
 
