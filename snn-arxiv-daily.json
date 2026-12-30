@@ -1,5 +1,9 @@
 {
   "Spiking Neural Network": {
+    "2612.45924": "|**2026-12-29**|**Scalable photonic neural processing on networking chiplets**|Mitsumasa Nakajima et al.|[2612.45924v1](http://arxiv.org/abs/2612.45924v1)|\n",
+    "2612.21597": "|**2026-12-28**|**Low-Rank Recurrent Spiking Encoder for Implantable Speech Brain-Computer Interfaces**|Eunyeong Ko et al.|[2612.21597v2](http://arxiv.org/abs/2612.21597v2)|\n",
+    "2612.45610": "|**2026-12-28**|**Can Large Language Models Directly Construct Neural Robot Policies?**|Qian Ye et al.|[2612.45610v1](http://arxiv.org/abs/2612.45610v1)|\n",
+    "2612.44496": "|**2026-12-28**|**Breaking the Loop: A Cross-Layer Security Evaluation of Spiking UAV Autonomy**|Jamal Uddin Tanvin et al.|[2612.44496v1](http://arxiv.org/abs/2612.44496v1)|\n",
     "2612.40393": "|**2026-12-24**|**NeuroCIM - Neuromorphic-Controlled Intelligent Metasurfaces: Architecture, Design, and Research Challenges**|Aris Karampelas Timotijevic et al.|[2612.40393v1](http://arxiv.org/abs/2612.40393v1)|\n",
     "2612.40014": "|**2026-12-23**|**Spikes as Needed: Energy-Efficient and Noise-Robust Distributed Neuromorphic Encoding**|Yuchen Yuan et al.|[2612.40014v1](http://arxiv.org/abs/2612.40014v1)|\n",
     "2612.39210": "|**2026-12-23**|**CRAMER: Low-power CNN-based Hardware Design for Real-time EMG-based Hand Gesture Recognition**|Kamal Sai Malla et al.|[2612.39210v1](http://arxiv.org/abs/2612.39210v1)|\n",
@@ -19,7 +23,6 @@
     "2612.25084": "|**2026-12-15**|**Pattern Storage and Retrieval in CA3-Inspired Spiking Neural Networks at Reduced Scales**|Ribka Tiruneh et al.|[2612.25084v1](http://arxiv.org/abs/2612.25084v1)|\n",
     "2612.24685": "|**2026-12-15**|**ITL-RSTDP: A Hardware-Efficient Reward-Modulated STDP Learning Engine with Intrinsic-Timing and Logarithmic Approximation**|Haihang Xia et al.|[2612.24685v1](http://arxiv.org/abs/2612.24685v1)|\n",
     "2612.25274": "|**2026-12-15**|**Biological Realism in Spiking Neural Networks: Receptive Fields, Reward-Modulated Plasticity, and Prediction Reliability**|Andreas Massey et al.|[2612.25274v1](http://arxiv.org/abs/2612.25274v1)|\n",
-    "2612.21597": "|**2026-12-14**|**Low-Rank Recurrent Spiking Encoder for Implantable Speech Brain-Computer Interfaces**|Eunyeong Ko et al.|[2612.21597v1](http://arxiv.org/abs/2612.21597v1)|\n",
     "2612.21544": "|**2026-12-14**|**Spikemaxxing: more expression per spike at less hardware cost using learned reordering matrices**|Sebastian Fieldhouse et al.|[2612.21544v1](http://arxiv.org/abs/2612.21544v1)|\n",
     "2612.23091": "|**2026-12-14**|**Temporal Processing with Delays in Spiking Neural Networks for Intracortical Phoneme Decoding**|Aleksandra Wisniewska et al.|[2612.23091v1](http://arxiv.org/abs/2612.23091v1)|\n",
     "2612.15153": "|**2026-12-12**|**RFspkSSM: Spiking State Space Models for Efficient Radar Target Recognition**|Praval Gupta et al.|[2612.15153v2](http://arxiv.org/abs/2612.15153v2)|\n",
