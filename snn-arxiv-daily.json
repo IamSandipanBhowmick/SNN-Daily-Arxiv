@@ -1,5 +1,8 @@
 {
   "Spiking Neural Network": {
+    "2612.49355": "|**2026-12-30**|**Spiking Encoder-Only Active Inference: Dynamic Control through Neuromorphic Joint-Embedding Learning**|Viet Dung Nguyen et al.|[2612.49355v1](http://arxiv.org/abs/2612.49355v1)|\n",
+    "2612.48624": "|**2026-12-30**|**Fully asynchronous simulation of sparse spiking networks**|Leo Nguyen et al.|[2612.48624v1](http://arxiv.org/abs/2612.48624v1)|\n",
+    "2612.47881": "|**2026-12-30**|**Cross-Modal Mixture for Knowledge Transfer in Spiking Neural Networks**|Sikai Jin et al.|[2612.47881v1](http://arxiv.org/abs/2612.47881v1)|\n",
     "2612.45924": "|**2026-12-29**|**Scalable photonic neural processing on networking chiplets**|Mitsumasa Nakajima et al.|[2612.45924v1](http://arxiv.org/abs/2612.45924v1)|\n",
     "2612.46501": "|**2026-12-29**|**An analytically tractable spiking neuron model with tunable bandwidth and efficiency of population coding**|Wei Wei et al.|[2612.46501v1](http://arxiv.org/abs/2612.46501v1)|\n",
     "2612.21597": "|**2026-12-28**|**Low-Rank Recurrent Spiking Encoder for Implantable Speech Brain-Computer Interfaces**|Eunyeong Ko et al.|[2612.21597v2](http://arxiv.org/abs/2612.21597v2)|\n",
