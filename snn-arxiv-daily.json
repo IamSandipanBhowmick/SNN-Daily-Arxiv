@@ -1,5 +1,7 @@
 {
   "Spiking Neural Network": {
+    "2612.50180": "|**2026-12-31**|**AQSpike: Efficient FPGA Hardware Generation for Spiking Neural Networks**|Chang Sun et al.|[2612.50180v1](http://arxiv.org/abs/2612.50180v1)|\n",
+    "2612.50174": "|**2026-12-31**|**P-SpikeDTA: A Photonic Neuromorphic Spiking Graph Framework for Drug-Target Affinity Prediction**|Shuai Wang et al.|[2612.50174v1](http://arxiv.org/abs/2612.50174v1)|\n",
     "2612.49355": "|**2026-12-30**|**Spiking Encoder-Only Active Inference: Dynamic Control through Neuromorphic Joint-Embedding Learning**|Viet Dung Nguyen et al.|[2612.49355v1](http://arxiv.org/abs/2612.49355v1)|\n",
     "2612.48624": "|**2026-12-30**|**Fully asynchronous simulation of sparse spiking networks**|Leo Nguyen et al.|[2612.48624v1](http://arxiv.org/abs/2612.48624v1)|\n",
     "2612.47881": "|**2026-12-30**|**Cross-Modal Mixture for Knowledge Transfer in Spiking Neural Networks**|Sikai Jin et al.|[2612.47881v1](http://arxiv.org/abs/2612.47881v1)|\n",
